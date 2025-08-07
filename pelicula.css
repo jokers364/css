@@ -1,0 +1,94 @@
+
+  <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+    body {
+      background: linear-gradient(rgba(0, 0, 0, .50), rgba(0,0,0,.50)),
+      url(https://image.tmdb.org/t/p/original/tf0bH7UWqhZg2PQaYiQrxzXW2jv.jpg) no-repeat center;
+      background-size: cover;
+      background-attachment: fixed;
+      margin: 0;
+      font-family: Consolas, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: white;
+      text-align: center;
+    }
+
+    .header {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background: transparent;
+    }
+
+    .header-logo {
+      color: red;
+      font-size: 24px;
+    }
+
+    h1 {
+      color: #FF3131;
+      background:linear-gradient(rgba(0, 0, 0, .50) 0%, rgba(0,0,0,.50) 100%);
+      margin: 0;
+      padding: 10px;
+      border-radius: 25px;
+    }
+
+    h2 {
+      color: #fff;
+      background:linear-gradient(rgba(0, 0, 0, .50) 0%, rgba(0,0,0,.50) 100%);
+      margin: 0;
+      padding: 10px;
+      border-radius: 25px;
+    }
+    .play-container {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .play-btn {
+      display: inline-block;
+      padding: 15px 30px;
+      text-decoration: none;
+      font-size: 24px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.2);
+      color: white;
+      box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+      transition: 0.3s ease-in-out;
+      text-align: center;
+      outline: none;
+    }
+
+    .play-btn:hover, .play-btn:focus {
+      background: rgba(255, 255, 255, 0.4);
+      box-shadow: 0 0 30px rgba(255, 255, 255, 0.9);
+      transform: scale(1.05);
+      outline: 2px solid transparent;
+    }
+
+    @media screen and (max-width: 768px) {
+      .play-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media screen and (max-width: 480px) {
+      .play-container {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+  </style>
